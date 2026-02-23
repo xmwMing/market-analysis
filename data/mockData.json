@@ -1,0 +1,36 @@
+{
+  "categories": [
+    { "name": "Smart Home", "baseGrowth": 85, "baseDuration": 90, "baseConcentration": 70 },
+    { "name": "Pet Supplies", "baseGrowth": 92, "baseDuration": 85, "baseConcentration": 60 },
+    { "name": "Outdoor Gear", "baseGrowth": 78, "baseDuration": 80, "baseConcentration": 65 },
+    { "name": "Fitness Wear", "baseGrowth": 65, "baseDuration": 70, "baseConcentration": 80 },
+    { "name": "Phone Cases", "baseGrowth": 50, "baseDuration": 40, "baseConcentration": 90 },
+    { "name": "Beauty Tools", "baseGrowth": 88, "baseDuration": 60, "baseConcentration": 55 },
+    { "name": "Eco-friendly Bags", "baseGrowth": 75, "baseDuration": 85, "baseConcentration": 50 },
+    { "name": "Car Accessories", "baseGrowth": 70, "baseDuration": 80, "baseConcentration": 75 },
+    { "name": "Home Decor", "baseGrowth": 60, "baseDuration": 95, "baseConcentration": 85 },
+    { "name": "Kitchen Gadgets", "baseGrowth": 82, "baseDuration": 75, "baseConcentration": 65 }
+  ],
+  "clients": [
+    { "company": "TechFusion Ltd", "isIndependent": true, "skuCount": 150, "operationYears": 5, "category": "Smart Home" },
+    { "company": "CozyPets Inc", "isIndependent": false, "skuCount": 50, "operationYears": 2, "category": "Pet Supplies" },
+    { "company": "GreenGear", "isIndependent": true, "skuCount": 300, "operationYears": 8, "category": "Outdoor Gear" },
+    { "company": "FitStyle", "isIndependent": true, "skuCount": 80, "operationYears": 3, "category": "Fitness Wear" },
+    { "company": "GadgetCase", "isIndependent": false, "skuCount": 500, "operationYears": 10, "category": "Phone Cases" },
+    { "company": "BeautyX", "isIndependent": true, "skuCount": 200, "operationYears": 6, "category": "Beauty Tools" },
+    { "company": "EcoPack", "isIndependent": true, "skuCount": 120, "operationYears": 4, "category": "Eco-friendly Bags" },
+    { "company": "AutoZone Mini", "isIndependent": false, "skuCount": 60, "operationYears": 1, "category": "Car Accessories" },
+    { "company": "Decorify", "isIndependent": true, "skuCount": 250, "operationYears": 7, "category": "Home Decor" },
+    { "company": "KitchenPro", "isIndependent": false, "skuCount": 90, "operationYears": 3, "category": "Kitchen Gadgets" },
+    { "company": "SmartLife", "isIndependent": true, "skuCount": 180, "operationYears": 4, "category": "Smart Home" },
+    { "company": "PawsAndClaws", "isIndependent": false, "skuCount": 40, "operationYears": 1, "category": "Pet Supplies" },
+    { "company": "MountainHiker", "isIndependent": true, "skuCount": 350, "operationYears": 9, "category": "Outdoor Gear" },
+    { "company": "YogaFlow", "isIndependent": true, "skuCount": 70, "operationYears": 2, "category": "Fitness Wear" },
+    { "company": "MobileShell", "isIndependent": false, "skuCount": 600, "operationYears": 12, "category": "Phone Cases" },
+    { "company": "SkinCarePlus", "isIndependent": true, "skuCount": 220, "operationYears": 5, "category": "Beauty Tools" },
+    { "company": "GreenCarry", "isIndependent": true, "skuCount": 140, "operationYears": 3, "category": "Eco-friendly Bags" },
+    { "company": "CarMods", "isIndependent": false, "skuCount": 75, "operationYears": 2, "category": "Car Accessories" },
+    { "company": "HomeStyle", "isIndependent": true, "skuCount": 280, "operationYears": 6, "category": "Home Decor" },
+    { "company": "ChefTools", "isIndependent": false, "skuCount": 100, "operationYears": 4, "category": "Kitchen Gadgets" }
+  ]
+}
